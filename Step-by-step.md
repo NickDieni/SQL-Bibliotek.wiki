@@ -2,3 +2,11 @@
 Downloader man Microsoft server 2019 på en VM
 
 # Step: 2
+Installer både SQL Server Mangement Studio og SQL server express
+
+# Step: 3
+Så højreklikker man på net ikonet nede i højre hjørne og vælger “Open Network & Internet settings” og trykker på “Change adaper options” og højreklikker på sit Ethernet->Properties->Internet Protocol Version 4 (TCP/IPv4)->Properties->Use the following IP address, efter det skal man indtaste sine IP addresser ind.
+
+# Step: 4
+Nu skal firewall på slå fra og en regl skal laves, så først går man ind og søger Windows Defender Firewall->Turn Windows Defender Firewall on or off, og sætter man indstilingerne så de ser sådan ud 
+![](https://imgur.com/a/CfLuubr)
