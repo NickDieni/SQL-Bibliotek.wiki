@@ -9,4 +9,4 @@ Så højreklikker man på net ikonet nede i højre hjørne og vælger “Open Ne
 
 # Step: 4
 Nu skal firewall på slå fra og en regl skal laves, så først går man ind og søger Windows Defender Firewall->Turn Windows Defender Firewall on or off, og sætter man indstilingerne så de ser sådan ud 
-![Billed](https://imgur.com/a/CfLuubr)
+[Turn on and off](https://imgur.com/a/CfLuubr)
